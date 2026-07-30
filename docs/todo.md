@@ -14,8 +14,8 @@ Personal AI Agent（Local Only）の実装進捗を管理するためのTODOリ�
 - [x] pytest / ruff による検証を通す
 - [x] Git repository を初期化する
 - [x] GitHub 公開リポジトリへ push する
-- [ ] Notion TODO データベースを作成する
-- [ ] Notion TODO データベースへ現在の進捗を同期する
+- [x] Notion TODO データベースを作成する
+- [x] Notion TODO データベースへ現在の進捗を同期する
 
 ## 次にやること
 
@@ -33,3 +33,6 @@ Personal AI Agent（Local Only）の実装進捗を管理するためのTODOリ�
 ## 運用メモ
 
 Notion は表示用の Projection として扱う。真の進捗データは将来的に Database 側へ保持し、Notion には読みやすい形で同期する。
+
+Notion TODO database:
+https://app.notion.com/p/5d2fbb1e2a19465c8cc4b9c2c60defc2
